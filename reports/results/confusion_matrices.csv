@@ -1,0 +1,4 @@
+model,tn,fp,fn,tp
+knn_pca,1384,499,77,262
+random_forest,1617,266,57,282
+decision_tree,1559,324,56,283

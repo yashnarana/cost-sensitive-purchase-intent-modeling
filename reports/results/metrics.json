@@ -1,0 +1,47 @@
+{
+  "knn_pca": {
+    "roc_auc": 0.837568557047453,
+    "tn": 1384,
+    "fp": 499,
+    "fn": 77,
+    "tp": 262,
+    "tpr": 0.7728613569321534,
+    "fpr": 0.26500265533722783,
+    "accuracy": 0.7407740774077408,
+    "precision_pos": 0.3442838370565046,
+    "recall_pos": 0.7728613569321534,
+    "f1_pos": 0.4763636363636364,
+    "best_threshold_by_net_benefit": 0.845,
+    "best_net_benefit_at_threshold": 604600.0
+  },
+  "random_forest": {
+    "roc_auc": 0.9193733090828198,
+    "tn": 1617,
+    "fp": 266,
+    "fn": 57,
+    "tp": 282,
+    "tpr": 0.831858407079646,
+    "fpr": 0.1412639405204461,
+    "accuracy": 0.8546354635463547,
+    "precision_pos": 0.5145985401459854,
+    "recall_pos": 0.831858407079646,
+    "f1_pos": 0.6358511837655016,
+    "best_threshold_by_net_benefit": 0.9500000000000001,
+    "best_net_benefit_at_threshold": 606350.0
+  },
+  "decision_tree": {
+    "roc_auc": 0.8994473138796591,
+    "tn": 1559,
+    "fp": 324,
+    "fn": 56,
+    "tp": 283,
+    "tpr": 0.8348082595870207,
+    "fpr": 0.17206585236325014,
+    "accuracy": 0.828982898289829,
+    "precision_pos": 0.46622734761120266,
+    "recall_pos": 0.8348082595870207,
+    "f1_pos": 0.5983086680761099,
+    "best_threshold_by_net_benefit": 0.965,
+    "best_net_benefit_at_threshold": 604500.0
+  }
+}
